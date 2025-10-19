@@ -16,7 +16,7 @@ const REGIONS: SaleRegion[] = ['North', 'South', 'East', 'West'];
 const PRODUCTS = {
   Electronics: ['Laptop', 'Smartphone', 'Headphones', 'Tablet'],
   Apparel: ['T-Shirt', 'Jeans', 'Jacket', 'Sneakers'],
-  Home Goods: ['Sofa', 'Lamp', 'Cookware Set', 'Towel Set'],
+  'Home Goods': ['Sofa', 'Lamp', 'Cookware Set', 'Towel Set'],
   Books: ['Sci-Fi Novel', 'Cookbook', 'History Book', 'Biography'],
 };
 
